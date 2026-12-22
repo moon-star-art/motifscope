@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-158%20passed-brightgreen)](#测试)
+[![Tests](https://img.shields.io/badge/tests-174%20passed-brightgreen)](#测试)
 
 ---
 
@@ -180,7 +180,7 @@ motifscope/
 │   ├── report/                 # 中文 HTML 报告
 │   ├── resources/              # 内置 19 条 JASPAR 基序
 │   └── cli.py
-├── tests/                      # 158 个测试，覆盖率 89%
+├── tests/                      # 174 个测试，覆盖率 89%
 ├── examples/
 │   ├── run_benchmark.py
 │   └── example.fa
@@ -219,7 +219,7 @@ pytest --cov=motifscope
 ```
 
 ```
-158 passed in ~3s
+174 passed in ~16s
 TOTAL coverage: 89%
 ```
 
